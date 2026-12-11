@@ -1,0 +1,19 @@
+{
+  "name": "多伦多 1B1B 看房实测仪 · iPhone 12 Pro Max",
+  "short_name": "多伦多看房仪",
+  "description": "25项多伦多整租1B1B量化清单 + 分贝1024点FFT + X55信号测速 + 日照遮挡 + 双模陀螺仪水平仪与秒表 (Rust Wasm32)",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
